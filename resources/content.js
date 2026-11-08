@@ -78,7 +78,9 @@ window.CONTENT = {
       title: "Apps I\u2019ve built",
       desc: "Side projects where I get to experiment with ideas and ship something of my own.",
       fastTitle: 'Fast <span class="app-card-badge">App Store</span>',
-      fastDesc: "A beautifully simple intermittent fasting tracker. No account required, no data collected. iPhone, iPad, Apple Watch, and Mac."
+      fastDesc: "A beautifully simple intermittent fasting tracker. No account required, no data collected. iPhone, iPad, Apple Watch, and Mac.",
+      mydaysoffTitle: 'MyDaysOff <span class="app-card-badge">Web &amp; iPhone</span>',
+      mydaysoffDesc: "Leave management for Belgian companies. Set your leave rules once, see what a change does before you save it, and let MyDaysOff count every request."
     },
     contact: {
       title: "Let\u2019s build something great.",
